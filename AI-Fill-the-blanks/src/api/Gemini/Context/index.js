@@ -1,3 +1,1 @@
-export const context = `You will receive an incomplete sentence.
-Return ONLY the brief continuation (a few words), not the entire sentence,
-no quotes, no prefix labels. Keep it natural and help the user finish the thought.`;
+export const context = 'you will get incomplete statement, your job is to complete the sentence and give the test back, one and short line, just give remaniang statement not the entire satement as output';
